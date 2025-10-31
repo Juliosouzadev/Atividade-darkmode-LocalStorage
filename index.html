@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade Dark Mode</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="menu">
+            <button>Inicio</button>
+            <button>Mercado</button>
+            <button>Sobre</button>
+            <button>Ajuda</button>
+            <button>Contato</button>
+            <label class="switch">
+                <input type="checkbox" id="modo">
+                <span class="slider round"></span>
+              </label>
+        </nav>
+    </header>
+<main class="grid">
+    <div class="card">Card 1</div>
+    <div class="card">Card 2</div>
+    <div class="card">Card 3</div>
+    <div class="card">Card 4</div>
+    <div class="card">Card 5</div>
+    <div class="card">Card 6</div>
+    <div class="card">Card 7</div>
+    <div class="card">Card 8</div>
+</main>
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span id="fechar">&times;</span>
+        
+<div class="form-box">
+        <form id="form">
+  <div class="field full">
+    <label for="nome">Nome:</label>
+    <input type="text" id="nome" name="nome" required>
+  </div>
+
+  <div class="field full">
+    <label for="end">Endereço:</label>
+    <input type="text" id="end" name="endereco" required>
+  </div>
+
+  <div class="field full">
+    <label for="tel">Telefone:</label>
+    <input type="tel" id="tel" name="telefone" maxlength="15" placeholder="(31)99999-9999" oninput="mascara_TELEFONE()" required>
+  </div>
+
+  <div class="field">
+    <label for="cpf">CPF:</label>
+    <input type="text" name="cpf" id="cpf" maxlength="14" placeholder="000.000.000-00" oninput="mascara_CPF(this)" required>
+  </div>
+
+  <div class="field">
+    <label for="idade">Idade:</label>
+    <input type="number" id="idade" name="idade" min="0" max="120" required>
+  </div>
+
+  <div class="field full">
+    <label for="rg">Rg:</label>
+    <input type="text" id="rg" name="rg" maxlength="12" placeholder="00.000.000-0" oninput="mascara_RG(this)" required>
+  </div>
+
+  <button type="submit" class="full">Enviar</button>
+</form>
+
+</div>
+    </div>
+</div>
+
+<footer>
+    <p> @J_souzaap - 2025</p>
+</footer>
+
+    <script src="index.js"></script>
+</body>
+</html>

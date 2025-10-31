@@ -1,0 +1,257 @@
+:root{
+    --bg: #f4f4f4;
+    --text: #000000;
+    --card: #b0a7e0;
+    --focus: #6f61d6;
+    --input-bg: #ffffff;
+  --input-text: #111;
+  --input-border: #00000033;
+}
+
+.dark{
+    --bg: #f4f4f4;
+    --text: #ffffff;
+    --card: #2a1047;
+      --focus: #a897ff;
+      --input-bg: #3b2a5e;
+  --input-text: #fff;
+  --input-border: #ffffff33;
+}
+
+body{
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    transition: 0.3s;
+}
+
+.menu{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 35px;
+    background: var(--card)
+}
+.menu button{
+    background: none;
+    border:none;
+    color: var(--text);
+    font-size: 16px;
+    cursor: pointer;
+}
+footer{
+    text-align: center;
+    padding: 40px;
+    background-color: var(--card);
+    box-shadow: 0 -1px 5px #0002;
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 90px;
+    padding: 40px;
+}
+.card{
+    background: var(--card);
+    border-radius: 30px;
+    padding: 130px;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 2px 5px #0002;
+}
+.card:hover{
+    transform: scale(1.05);
+}
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 60px;
+    height: 34px;
+  }
+  .switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+  }
+  
+  .slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #000000;
+    -webkit-transition: .4s;
+    transition: .4s;
+  }
+  
+  .slider:before {
+    position: absolute;
+    content: "";
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    -webkit-transition: .4s;
+    transition: .4s;
+  }
+  
+  input:checked + .slider {
+    background-color: #2196F3;
+  }
+  
+  input:focus + .slider {
+    box-shadow: 0 0 1px #2196F3;
+  }
+  
+  input:checked + .slider:before {
+    -webkit-transform: translateX(26px);
+    -ms-transform: translateX(26px);
+    transform: translateX(26px);
+  }
+  
+  .slider.round {
+    border-radius: 34px;
+  }
+  
+  .slider.round:before {
+    border-radius: 50%;
+  }
+
+.modal{
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+}
+
+.modal-content{
+  position: relative;           
+  width: 520px;                
+  max-width: calc(100% - 32px);
+  border-radius: 14px;          
+  padding: 32px 36px 28px 36px; 
+}
+
+#form{
+  display: grid; 
+  grid-template-columns: 1fr 1fr; 
+  gap: 14px 16px;
+  text-align: left;
+}
+
+.field{ display: flex; flex-direction: column; gap: 6px; }
+
+#form .full{ grid-column: 1 / -1; }
+
+#form label{
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+}
+#form input{
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1px solid var(--input-border);
+  border-radius: 10px;
+  background: var(--input-bg);
+  color: var(--input-text);
+  outline: none;
+}
+#form input:focus{
+  border-color: var(--focus);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--focus) 30%, transparent);
+}
+
+/* Botão */
+#form button{
+  justify-self: end;           
+  padding: 10px 18px;
+  border: none;
+  border-radius: 10px;
+  background: var(--focus);
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 2px 6px #0002;
+}
+#form button.full{ justify-self: stretch; } 
+
+
+#fechar{
+  position: absolute;
+  top: 10px;
+  right: 15px;
+    float: right;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 18px;
+    color: var(--text, #222);
+}
+
+.form-box {
+  background: var(--card, #b0a7e0); 
+  padding: 35px 40px;
+  border-radius: 16px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.25);
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto; 
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  backdrop-filter: blur(8px);
+}
+
+.dark .form-box {
+  background: rgba(60, 40, 90, 0.8);
+}
+
+.dados-grid{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  background: var(--input-bg);
+  color: var(--input-text);
+  border-radius: 12px;
+  padding: 16px 20px;
+  border: 1px solid var(--input-border);
+  box-shadow: 0 2px 6px #0002;
+}
+
+.dados-item{
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  background: transparent;
+}
+
+.dados-label{
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text);
+  opacity: 0.8;
+}
+
+.dados-valor{
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text);
+  word-wrap: break-word;
+  line-height: 1.3;
+}
+
+.dados-item.endereco{
+  grid-column: 1 / -1;
+}

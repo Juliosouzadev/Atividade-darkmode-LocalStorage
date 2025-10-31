@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dados Salvos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="">
+<header>
+  <nav class="menu">
+    <button>Inicio</button>
+    <button>Mercado</button>
+    <button>Sobre</button>
+    <button>Ajuda</button>
+    <button>Contato</button>
+
+    <label class="switch">
+      <input type="checkbox" id="modo2">
+      <span class="slider round"></span>
+    </label>
+  </nav>
+</header>
+
+<main class="grid">
+  <div class="card">Card 1</div>
+    <div class="card">Card 2</div>
+    <div class="card">Card 3</div>
+    <div class="card">Card 4</div>
+    <div class="card">Card 5</div>
+    <div class="card">Card 6</div>
+    <div class="card">Card 7</div>
+    <div class="card">Card 8</div>
+</main>
+
+<div id="modal-dados" class="modal" style="display:flex;">
+  <div class="modal-content">
+    <span id="fechar2">&times;</span>
+
+    <div class="form-box">
+      <h2 style="margin:0; font-size:18px; font-weight:700; color:var(--text);">
+        Dados cadastrados
+      </h2>
+
+      <div class="dados-grid" id="dadosGrid">
+      </div>
+
+      <button id="voltarBtn" class="full" style="margin-top:10px; border:none; border-radius:10px; background:var(--focus); color:#fff; font-weight:700; padding:10px 18px; cursor:pointer; box-shadow:0 2px 6px #0002;">
+        Voltar para o formulário
+      </button>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <p>@J_souzaap - 2025</p>
+</footer>
+
+<script src="dados.js"></script>
+</body>
+</html>
